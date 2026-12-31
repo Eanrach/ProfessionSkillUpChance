@@ -4,6 +4,8 @@
 tests/
 dist/
 assets/
+docs/
+README.en.md
 node_modules/
 __pycache__/
 *.py[cod]

@@ -25,6 +25,7 @@ ADDON_NAME = "ProfessionSkillUpChance"
 EXTRA_FILES = (
     "tools/generate_breakpoints.py",
     "README.md",
+    "README.en.md",
     "CHANGELOG.md",
     "LICENSE",
 )

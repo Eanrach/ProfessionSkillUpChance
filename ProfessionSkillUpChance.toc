@@ -1,8 +1,10 @@
 ## Interface: 120000, 120001, 120005, 120007, 120100, 120105, 120107, 120200
-## Title: |cff8ad4ffProfession Skill-Up Chance|r
+## Title: Profession Skill-Up Chance
+## Title-zhCN: 专业升点几率
 ## Notes: Shows the chance of a skill point for each recipe in the profession window, on the recipe rows and in a panel under the recipe. Retail only.
+## Notes-zhCN: 在专业窗口显示配方升点概率：配方列表行尾显示百分比，配方下方显示技能等级、概率与断点条。仅支持正式服。
 ## Author: ProfessionSkillUpChance contributors
-## Version: 2.0.0
+## Version: 2.0.1
 ## SavedVariables: ProfessionSkillUpChanceDB
 ## X-License: MIT
 ## X-Data-Source: Blizzard SkillLineAbility build 12.1.7.71586 via wago.tools

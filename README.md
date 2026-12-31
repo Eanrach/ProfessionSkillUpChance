@@ -1,14 +1,17 @@
 # Profession SkillUp Chance
 
+![图标](assets/logo.png)
+
 魔兽世界正式服单体插件，在专业窗口显示配方升级技能点的概率。
 
-- 当前版本：2.0.0
+- 当前版本：2.0.1
 - 适用版本：正式服 12.x（TOC Interface 120000–120200；数据构建 12.1.7.71586）
 - 许可：MIT（见 [LICENSE](LICENSE)）
 - 更新记录：[CHANGELOG.md](CHANGELOG.md)
+- English README：[README.en.md](README.en.md)
 - 项目主页：[GitHub](https://github.com/Eanrach/ProfessionSkillUpChance)
 - 下载：[GitHub Releases](https://github.com/Eanrach/ProfessionSkillUpChance/releases/latest)
-- 新手盒子：[ProfessionSkillUpChance 专业升点几率](https://www.wclbox.com/games/1/PluginItem/51214)
+- 新手盒子：[专业升点几率](https://www.wclbox.com/games/1/PluginItem/51214)
 
 ## 界面示意
 
@@ -29,7 +32,7 @@
 
 ## 安装
 
-1. 从 [Releases](https://github.com/Eanrach/ProfessionSkillUpChance/releases/latest) 下载 `ProfessionSkillUpChance-v2.0.0.zip`。
+1. 从 [Releases](https://github.com/Eanrach/ProfessionSkillUpChance/releases/latest) 下载 `ProfessionSkillUpChance-v2.0.1.zip`。
 2. 解压后把 `ProfessionSkillUpChance` 文件夹放进 `World of Warcraft/_retail_/Interface/AddOns/`。
 3. 重新加载界面或重启游戏。
 
@@ -90,6 +93,8 @@ Core.lua                      主逻辑
 Breakpoints.lua               断点数据（生成）
 Locales.lua                   中英文文案
 assets/                       图标与界面示意图片
+docs/                         各平台发布用的中文、英文描述
+README.en.md                  英文说明
 tools/generate_breakpoints.py 断点数据生成脚本
 tools/build_release.py        打包发布 zip 与 SHA256SUMS.txt
 tests/                        离线测试与语法检查
