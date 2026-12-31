@@ -2,7 +2,7 @@
 发帖前处理（不要复制到帖子里）
 1. 标题使用下面这一行：
    专业升级几率：显示配方升级概率
-2. 在 NGA 发帖编辑器里上传附件 ProfessionSkillUpChance-v2.0.3.zip，
+2. 在 NGA 发帖编辑器里上传附件 ProfessionSkillUpChance-v2.0.4.zip，
    把正文“下载”部分那一行【…】替换成编辑器生成的 [attach] 行。
 3. 在编辑器里上传 assets/preview-rows.png 与 assets/preview-panel.png，
    把正文里对应的两行【…】替换成编辑器生成的图片标签。
@@ -10,11 +10,11 @@
 ================================================================
 （以下为帖子正文，从下一行开始复制）
 
-[quote][b]专业升级几率[/b]：在专业窗口显示配方升级概率。
+[quote][b]专业升级几率[/b]：在专业窗口显示配方升级概率。复刻 EllesmereUI 的专业升级概率功能。
 适用：正式服 12.1.7（Interface 120107）｜简体中文 / English｜无第三方依赖｜MIT
 [b]下载[/b]
-【发帖时在此上传附件 ProfessionSkillUpChance-v2.0.3.zip，保留编辑器生成的 [attach] 行】
-GitHub Releases：https://github.com/Eanrach/ProfessionSkillUpChance/releases/tag/v2.0.3
+【发帖时在此上传附件 ProfessionSkillUpChance-v2.0.4.zip，保留编辑器生成的 [attach] 行】
+GitHub Releases：https://github.com/Eanrach/ProfessionSkillUpChance/releases/tag/v2.0.4
 新手盒子：https://www.wclbox.com/games/1/PluginItem/51214
 CurseForge：[待确认，发布前替换为项目页面链接][/quote]
 
@@ -66,39 +66,12 @@ CurseForge：[待确认，发布前替换为项目页面链接][/quote]
 [list]
 [*]仅支持正式服 12.x；经典旧世、探索赛季、周年服、Mists 等不适用。
 [*]数据对应构建 12.1.7.71586；游戏更新后新增的配方需要重新生成 Breakpoints.lua（生成脚本随包提供），缺少断点的配方不显示概率。
-[*]若同时启用 EllesmereUI 的专业窗口美化模块，可能出现两套几率显示；可分别用各插件的开关关闭。
+[*]若同时启用其他专业窗口美化插件并出现两套几率显示，可分别用各插件的开关关闭。
 [*]离线测试 25 组通过，Lua 5.1 语法检查通过；实机显示以你的客户端为准。
-[/list]
-
-[size=130%][b]更新[/b][/size]
-[b]2.0.3[/b]
-[list]
-[*]修正措辞：统一使用“升级”。
-[*]扩写 CurseForge 中英文描述与 Summary。
-[*]功能、数据与 2.0.2 相同。
-[/list]
-[b]2.0.2[/b]
-[list]
-[*]界面与说明统一使用“升级”措辞，界面示意图同步更新。
-[*]功能、数据与 2.0.1 相同。
-[/list]
-[b]2.0.1[/b]
-[list]
-[*]图标改为无文字图形。
-[*]插件描述文件增加本地化标题与说明：默认英文，简体中文使用 Title-zhCN / Notes-zhCN。
-[*]新增英文 README、CurseForge 中英文描述与新手盒子中文描述。
-[*]功能、数据与 2.0.0 相同。
-[/list]
-[b]2.0.0[/b]
-[list]
-[*]首个公开版本，独立实现，MIT 许可。
-[*]配方列表行内百分比与配方下方的升级几率面板。
-[*]断点数据从暴雪 SkillLineAbility 表生成，生成脚本随包提供。
 [/list]
 
 [size=130%][b]项目地址[/b][/size]
 GitHub：https://github.com/Eanrach/ProfessionSkillUpChance
-更新记录：https://github.com/Eanrach/ProfessionSkillUpChance/blob/main/CHANGELOG.md
 English README：https://github.com/Eanrach/ProfessionSkillUpChance/blob/main/README.en.md
 问题反馈：https://github.com/Eanrach/ProfessionSkillUpChance/issues
 
@@ -106,4 +79,4 @@ English README：https://github.com/Eanrach/ProfessionSkillUpChance/blob/main/RE
 回帖请附：复现步骤、[code]/psuc debug[/code] 的输出、报错文字或截图。
 
 [size=130%][b]许可[/b][/size]
-独立实现，不包含 EllesmereUI 的代码或数据文件；代码、文档与断点表以 MIT 许可发布。断点数值来自暴雪游戏数据表。不附属于暴雪娱乐，也未获其认可。
+复刻 EllesmereUI 的专业升级概率功能。代码、文档与断点表以 MIT 许可发布。断点数值来自暴雪游戏数据表。不附属于暴雪娱乐，也未获其认可。

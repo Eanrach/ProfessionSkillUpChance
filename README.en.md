@@ -1,11 +1,10 @@
 # Profession Skill-Up Chance
 
-A World of Warcraft retail addon that shows how likely each profession recipe is to grant a skill point.
+A World of Warcraft retail addon and a remake of EllesmereUI's profession upgrade probability feature. It shows how likely each profession recipe is to grant a skill point.
 
-- Current version: 2.0.3
+- Current version: 2.0.4
 - Supported client: Retail 12.x (TOC Interface 120000–120200; breakpoint data build 12.1.7.71586)
 - License: MIT (see [LICENSE](LICENSE))
-- Changelog: [CHANGELOG.md](CHANGELOG.md)
 - Repository: [GitHub](https://github.com/Eanrach/ProfessionSkillUpChance)
 - Downloads: [GitHub Releases](https://github.com/Eanrach/ProfessionSkillUpChance/releases/latest)
 - Chinese README: [README.md](README.md)
@@ -28,7 +27,7 @@ Rendered from the addon's actual strings; not in-game screenshots.
 
 ## Installation
 
-1. Download `ProfessionSkillUpChance-v2.0.3.zip` from [Releases](https://github.com/Eanrach/ProfessionSkillUpChance/releases/latest).
+1. Download `ProfessionSkillUpChance-v2.0.4.zip` from [Releases](https://github.com/Eanrach/ProfessionSkillUpChance/releases/latest).
 2. Extract the `ProfessionSkillUpChance` folder into `World of Warcraft/_retail_/Interface/AddOns/`.
 3. Reload the UI or restart the game.
 
@@ -80,6 +79,6 @@ See [tests/README.md](tests/README.md) for what the offline harness covers.
 
 ## License
 
-Independent implementation; it contains no EllesmereUI code or data files. Code, documentation and the bundled breakpoint table are released under the MIT License (see [LICENSE](LICENSE)).
+A remake of EllesmereUI's profession upgrade probability feature. Code, documentation and the bundled breakpoint table are released under the MIT License (see [LICENSE](LICENSE)).
 
 Breakpoint values come from Blizzard's game data. Use of the addon is also subject to Blizzard's Terms of Service and add-on policy. Not affiliated with or endorsed by Blizzard Entertainment.

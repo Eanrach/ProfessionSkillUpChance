@@ -1,8 +1,8 @@
 # ProfessionSkillUpChance（专业升级几率）
 
-魔兽世界正式服插件。它在专业窗口的两个位置显示配方升级几率：配方列表每行行尾的百分比，以及选中配方后窗体下方的“升级几率”面板。
+魔兽世界正式服插件。复刻 EllesmereUI 的专业升级概率功能，在专业窗口的两个位置显示配方升级几率：配方列表每行行尾的百分比，以及选中配方后窗体下方的“升级几率”面板。
 
-- 当前版本：2.0.3
+- 当前版本：2.0.4
 - 适用客户端：正式服 12.x（TOC Interface 120000–120200）
 - 界面语言：简体中文（zhCN）与英文（其他客户端回退英文）
 - 随包数据：暴雪 `SkillLineAbility` 表，构建 12.1.7.71586，7977 条断点
@@ -59,7 +59,7 @@
 
 ## 安装
 
-1. 下载 `ProfessionSkillUpChance-v2.0.3.zip`。
+1. 下载 `ProfessionSkillUpChance-v2.0.4.zip`。
 2. 解压到正式服插件目录 `World of Warcraft\_retail_\Interface\AddOns\`，确认最终路径为 `...\Interface\AddOns\ProfessionSkillUpChance\ProfessionSkillUpChance.toc`。
 3. 重启游戏，或在游戏内输入 `/reload`。
 4. 在角色选择界面的插件列表中确认启用“专业升级几率”（英文客户端为 Profession Skill-Up Chance）。
@@ -109,7 +109,7 @@ python tools/generate_breakpoints.py SkillLineAbility.csv 构建号 ProfessionSk
 
 - 不修改暴雪原有脚本逻辑；只通过 `hooksecurefunc` 挂钩 `SchematicForm:Init`、`UpdateOutputItem` 与配方行的 `SetCraftableCount`，其余均为自建框体与纹理。
 - 与 NDui 等界面插件共存：整窗体内缩背景框按背景处理，不参与避让统计。
-- 若同时启用 EllesmereUI 的“专业窗口美化”模块，可能出现两套几率显示；可用各自开关关闭（本插件：`/psuc row`、`/psuc panel`）。
+- 若同时启用其他专业窗口美化插件并出现两套几率显示，可用各自开关关闭（本插件：`/psuc row`、`/psuc panel`）。
 - Auctionator 的制造信息等挂在窗体上的文字/框体按实际绘制内容参与避让。
 - 不适用于经典旧世、探索赛季、周年服、Mists 等非正式服客户端。
 
@@ -121,47 +121,23 @@ python tools/generate_breakpoints.py SkillLineAbility.csv 构建号 ProfessionSk
 - 面板不显示时：若 debug 的“模式”为 `none`，表示当前窗体底部没有可用空间或配方不满足显示条件；可先 `/psuc panel` 关闭再打开以重试布局。
 - 反馈问题时请附 `/psuc debug` 输出、复现步骤与截图。
 
-## 更新记录
+## 许可
 
-### 2.0.3
-
-- 修正措辞：统一使用“升级”。
-- 扩写 CurseForge 中英文描述与 Summary。
-- 功能、数据与 2.0.2 相同。
-
-### 2.0.2
-
-- 界面文案、描述文件与平台描述统一使用“升级”措辞。
-
-### 2.0.1
-
-- 图标改为无文字图形。
-- TOC 增加本地化标题与说明字段。
-- 新增英文 README 与双语平台描述。
-
-### 2.0.0
-
-- 首个公开版本，独立实现，MIT 许可。
-- 配方列表行内百分比与配方下方的升级几率面板。
-- 断点数据从暴雪 `SkillLineAbility` 表生成，生成脚本随包提供。
-
-## 许可与来源
-
-本插件为独立实现，不包含 EllesmereUI 的代码或数据文件。代码、文档与自带断点表以 MIT 许可发布。断点数值来自暴雪游戏数据表；插件的使用同时受暴雪用户协议与插件政策约束。不附属于 Blizzard Entertainment，也未获其认可。
+本插件复刻 EllesmereUI 的专业升级概率功能。代码、文档与自带断点表以 MIT 许可发布。断点数值来自暴雪游戏数据表；插件的使用同时受暴雪用户协议与插件政策约束。不附属于 Blizzard Entertainment，也未获其认可。
 
 ## 链接
 
 - GitHub：https://github.com/Eanrach/ProfessionSkillUpChance
-- GitHub Releases：https://github.com/Eanrach/ProfessionSkillUpChance/releases/tag/v2.0.3
+- GitHub Releases：https://github.com/Eanrach/ProfessionSkillUpChance/releases/tag/v2.0.4
 - 新手盒子：https://www.wclbox.com/games/1/PluginItem/51214
 
 ---
 
 # ProfessionSkillUpChance
 
-A World of Warcraft retail addon that shows the profession upgrade chance in two places: a percentage at the end of every recipe row, and an "upgrade chance" panel below the selected recipe.
+A World of Warcraft retail addon and a remake of EllesmereUI's profession upgrade probability feature. It shows the profession upgrade chance in two places: a percentage at the end of every recipe row, and an "upgrade chance" panel below the selected recipe.
 
-- Version: 2.0.3
+- Version: 2.0.4
 - Client: Retail 12.x (TOC Interface 120000–120200)
 - UI languages: Simplified Chinese (zhCN) and English (fallback for other clients)
 - Bundled data: Blizzard `SkillLineAbility` table, build 12.1.7.71586, 7977 breakpoint records
@@ -218,7 +194,7 @@ Offline renders using the addon's actual strings; not in-game screenshots. Actua
 
 ## Installation
 
-1. Download `ProfessionSkillUpChance-v2.0.3.zip`.
+1. Download `ProfessionSkillUpChance-v2.0.4.zip`.
 2. Extract into `World of Warcraft\_retail_\Interface\AddOns\`; the final path must be `...\Interface\AddOns\ProfessionSkillUpChance\ProfessionSkillUpChance.toc`.
 3. Restart the game or type `/reload`.
 4. In the AddOns list on the character screen, enable "Profession Skill-Up Chance" (显示为“专业升级几率” on zhCN clients).
@@ -268,7 +244,7 @@ python tools/generate_breakpoints.py SkillLineAbility.csv <build> ProfessionSkil
 
 - Does not change Blizzard's script logic; only post-hooks `SchematicForm:Init`, `UpdateOutputItem` and the recipe row's `SetCraftableCount` via `hooksecurefunc`. Everything else is its own frames and textures.
 - Coexists with NDui and similar skins: a backdrop frame inset over the whole form is treated as a background and does not block the panel.
-- If EllesmereUI's profession window skin module is enabled at the same time, two chance displays may appear; each can be turned off with its own switch (`/psuc row`, `/psuc panel` for this addon).
+- If another profession window skin addon shows its own chance at the same time, two displays may appear; each can be turned off with its own switch (`/psuc row`, `/psuc panel` for this addon).
 - Text and frames drawn on the form by other addons (for example Auctionator's crafting info) take part in the overlap avoidance as drawn content.
 - Not available for Classic, Season of Discovery, Anniversary, Mists or other non-retail clients.
 
@@ -280,34 +256,12 @@ python tools/generate_breakpoints.py SkillLineAbility.csv <build> ProfessionSkil
 - If the panel is missing and the debug mode is `none`, there is either no free space below the recipe or the recipe does not meet the show conditions; toggle `/psuc panel` off and on to retry the layout.
 - When reporting a problem, include the `/psuc debug` output, steps to reproduce and a screenshot.
 
-## Changelog
+## License
 
-### 2.0.3
-
-- Wording fixes: unified to "upgrade".
-- Expanded the bilingual CurseForge description and summary.
-- No functional or data changes since 2.0.2.
-
-### 2.0.2
-
-- Unified the interface, docs and platform descriptions to "upgrade" wording.
-
-### 2.0.1
-
-- Text-free logo; localized TOC title/notes; English README and bilingual platform docs.
-
-### 2.0.0
-
-- First public release, independent implementation under MIT.
-- Row percentages and the upgrade chance panel below the recipe.
-- Breakpoint data generated from Blizzard's `SkillLineAbility` table; generator included.
-
-## License and credits
-
-Independent implementation. Contains no EllesmereUI code or data files. Code, documentation and the bundled breakpoint table are released under the MIT License. Breakpoint values come from Blizzard's game data; use of the addon is also subject to Blizzard's Terms of Service and add-on policy. Not affiliated with or endorsed by Blizzard Entertainment.
+A remake of EllesmereUI's profession upgrade probability feature. Code, documentation and the bundled breakpoint table are released under the MIT License. Breakpoint values come from Blizzard's game data; use of the addon is also subject to Blizzard's Terms of Service and add-on policy. Not affiliated with or endorsed by Blizzard Entertainment.
 
 ## Links
 
 - GitHub: https://github.com/Eanrach/ProfessionSkillUpChance
-- GitHub Releases: https://github.com/Eanrach/ProfessionSkillUpChance/releases/tag/v2.0.3
+- GitHub Releases: https://github.com/Eanrach/ProfessionSkillUpChance/releases/tag/v2.0.4
 - NewBeeBox (Chinese): https://www.wclbox.com/games/1/PluginItem/51214

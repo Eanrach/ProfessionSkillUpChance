@@ -2,12 +2,11 @@
 
 ![图标](assets/logo.png)
 
-魔兽世界正式服单体插件，在专业窗口显示配方升级概率。
+魔兽世界正式服单体插件，在专业窗口显示配方升级概率。复刻 EllesmereUI 的专业升级概率功能。
 
-- 当前版本：2.0.3
+- 当前版本：2.0.4
 - 适用版本：正式服 12.x（TOC Interface 120000–120200；数据构建 12.1.7.71586）
 - 许可：MIT（见 [LICENSE](LICENSE)）
-- 更新记录：[CHANGELOG.md](CHANGELOG.md)
 - English README：[README.en.md](README.en.md)
 - 项目主页：[GitHub](https://github.com/Eanrach/ProfessionSkillUpChance)
 - 下载：[GitHub Releases](https://github.com/Eanrach/ProfessionSkillUpChance/releases/latest)
@@ -32,7 +31,7 @@
 
 ## 安装
 
-1. 从 [Releases](https://github.com/Eanrach/ProfessionSkillUpChance/releases/latest) 下载 `ProfessionSkillUpChance-v2.0.3.zip`。
+1. 从 [Releases](https://github.com/Eanrach/ProfessionSkillUpChance/releases/latest) 下载 `ProfessionSkillUpChance-v2.0.4.zip`。
 2. 解压后把 `ProfessionSkillUpChance` 文件夹放进 `World of Warcraft/_retail_/Interface/AddOns/`。
 3. 重新加载界面或重启游戏。
 
@@ -115,6 +114,6 @@ python tools/build_release.py
 
 ## 许可
 
-本插件为独立实现，不包含 EllesmereUI 的代码或数据文件。代码、文档与自带断点表以 MIT 许可发布，见 [LICENSE](LICENSE)。
+本插件复刻 EllesmereUI 的专业升级概率功能。代码、文档与自带断点表以 MIT 许可发布，见 [LICENSE](LICENSE)。
 
 断点数值来自暴雪游戏数据表；插件的使用同时受暴雪用户协议与插件政策约束。
