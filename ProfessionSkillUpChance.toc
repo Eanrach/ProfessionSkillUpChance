@@ -1,0 +1,12 @@
+## Interface: 120000, 120001, 120005, 120007, 120100, 120105, 120107, 120200
+## Title: |cff8ad4ffProfession Skill-Up Chance|r
+## Notes: Shows the chance of a skill point for each recipe in the profession window, on the recipe rows and in a panel under the recipe. Retail only.
+## Author: ProfessionSkillUpChance contributors
+## Version: 2.0.0
+## SavedVariables: ProfessionSkillUpChanceDB
+## X-License: MIT
+## X-Data-Source: Blizzard SkillLineAbility build 12.1.7.71586 via wago.tools
+
+Breakpoints.lua
+Locales.lua
+Core.lua
