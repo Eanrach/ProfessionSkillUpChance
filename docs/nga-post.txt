@@ -2,7 +2,7 @@
 发帖前处理（不要复制到帖子里）
 1. 标题使用下面这一行：
    专业升级几率：显示配方升级概率
-2. 在 NGA 发帖编辑器里上传附件 ProfessionSkillUpChance-v2.0.2.zip，
+2. 在 NGA 发帖编辑器里上传附件 ProfessionSkillUpChance-v2.0.3.zip，
    把正文“下载”部分那一行【…】替换成编辑器生成的 [attach] 行。
 3. 在编辑器里上传 assets/preview-rows.png 与 assets/preview-panel.png，
    把正文里对应的两行【…】替换成编辑器生成的图片标签。
@@ -10,18 +10,18 @@
 ================================================================
 （以下为帖子正文，从下一行开始复制）
 
-[quote][b]专业升级几率[/b]：在专业窗口显示配方升级技能点的概率。
+[quote][b]专业升级几率[/b]：在专业窗口显示配方升级概率。
 适用：正式服 12.1.7（Interface 120107）｜简体中文 / English｜无第三方依赖｜MIT
 [b]下载[/b]
-【发帖时在此上传附件 ProfessionSkillUpChance-v2.0.2.zip，保留编辑器生成的 [attach] 行】
-GitHub Releases：https://github.com/Eanrach/ProfessionSkillUpChance/releases/tag/v2.0.2
+【发帖时在此上传附件 ProfessionSkillUpChance-v2.0.3.zip，保留编辑器生成的 [attach] 行】
+GitHub Releases：https://github.com/Eanrach/ProfessionSkillUpChance/releases/tag/v2.0.3
 新手盒子：https://www.wclbox.com/games/1/PluginItem/51214
 CurseForge：[待确认，发布前替换为项目页面链接][/quote]
 
 [size=130%][b]功能[/b][/size]
 [list]
 [*]配方列表每行右端显示升级概率，文字颜色随难度：橙、黄、绿、灰。
-[*]选中配方后，配方窗体下方显示“升级几率”面板：技能等级、概率、单次技能点数（大于 1 时），以及橙、黄、绿、灰四段断点条和当前位置标记。
+[*]选中配方后，配方窗体下方显示“升级几率”面板：技能等级、概率、单次升级点数（大于 1 时），以及橙、黄、绿、灰四段断点条和当前位置标记。
 [*]面板按窗体底部剩余空间显示为完整（96px）、无标题紧凑（56px）或单行条（24px）；空间不足时隐藏，不覆盖配方内容与其他插件绘制的内容。
 [*]多阶级配方按已学到的最高阶级计算；未学会、不能升级或被锁定的配方不显示概率。
 [*]技能变化、切换配方、列表刷新时自动更新；打开专业窗口时按当前配方刷新。
@@ -56,7 +56,7 @@ CurseForge：[待确认，发布前替换为项目页面链接][/quote]
 [size=130%][b]计算方式[/b][/size]
 [list]
 [*]断点来自暴雪游戏数据表 SkillLineAbility：黄等级取 TrivialSkillLineRankLow，灰等级取 TrivialSkillLineRankHigh。随包数据为构建 12.1.7.71586，共 7977 条。
-[*]橙为必定获得技能点（100%），灰为不再获得技能点（0%）。
+[*]橙为必定升级（100%），灰为不会升级（0%）。
 [*]黄到灰之间按直线计算：[code]floor((灰 - 技能) / (灰 - 黄) * 100 + 0.5)[/code]；绿色配色从黄、灰的中点开始。
 [*]正式服先按基础技能等级判断配方是否落在游戏报告的难度区间；不符合时再用计入技能加成的等级；两者都不符合的黄、绿配方不显示概率。
 [*]面板断点条从 [code]max(1, 黄 - (灰 - 黄))[/code] 画到 [code]灰 + max(6, floor((灰 - 起点) * 0.08))[/code]，白线表示计算所用的技能等级。
@@ -71,6 +71,12 @@ CurseForge：[待确认，发布前替换为项目页面链接][/quote]
 [/list]
 
 [size=130%][b]更新[/b][/size]
+[b]2.0.3[/b]
+[list]
+[*]修正措辞：统一使用“升级”。
+[*]扩写 CurseForge 中英文描述与 Summary。
+[*]功能、数据与 2.0.2 相同。
+[/list]
 [b]2.0.2[/b]
 [list]
 [*]界面与说明统一使用“升级”措辞，界面示意图同步更新。

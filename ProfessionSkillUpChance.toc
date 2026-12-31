@@ -4,7 +4,7 @@
 ## Notes: Shows the chance of a skill point for each recipe in the profession window, on the recipe rows and in a panel under the recipe. Retail only.
 ## Notes-zhCN: 在专业窗口显示配方升级概率：配方列表行尾显示百分比，配方下方显示技能等级、概率与断点条。仅支持正式服。
 ## Author: ProfessionSkillUpChance contributors
-## Version: 2.0.2
+## Version: 2.0.3
 ## SavedVariables: ProfessionSkillUpChanceDB
 ## X-License: MIT
 ## X-Data-Source: Blizzard SkillLineAbility build 12.1.7.71586 via wago.tools
