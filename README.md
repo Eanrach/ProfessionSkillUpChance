@@ -8,6 +8,7 @@
 - 更新记录：[CHANGELOG.md](CHANGELOG.md)
 - 项目主页：[GitHub](https://github.com/Eanrach/ProfessionSkillUpChance)
 - 下载：[GitHub Releases](https://github.com/Eanrach/ProfessionSkillUpChance/releases/latest)
+- 新手盒子：[ProfessionSkillUpChance 专业升点几率](https://www.wclbox.com/games/1/PluginItem/51214)
 
 ## 界面示意
 
