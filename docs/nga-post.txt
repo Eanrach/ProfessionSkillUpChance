@@ -1,0 +1,98 @@
+================================================================
+发帖前处理（不要复制到帖子里）
+1. 标题使用下面这一行：
+   专业升点几率：显示配方升点概率
+2. 在 NGA 发帖编辑器里上传附件 ProfessionSkillUpChance-v2.0.1.zip，
+   把正文“下载”部分那一行【…】替换成编辑器生成的 [attach] 行。
+3. 在编辑器里上传 assets/preview-rows.png 与 assets/preview-panel.png，
+   把正文里对应的两行【…】替换成编辑器生成的图片标签。
+4. 取得 CurseForge 项目页面链接后，替换正文里的“[待确认，发布前替换为项目页面链接]”。
+================================================================
+（以下为帖子正文，从下一行开始复制）
+
+[quote][b]专业升点几率[/b]：在专业窗口显示配方升级技能点的概率。
+适用：正式服 12.1.7（Interface 120107）｜简体中文 / English｜无第三方依赖｜MIT
+[b]下载[/b]
+【发帖时在此上传附件 ProfessionSkillUpChance-v2.0.1.zip，保留编辑器生成的 [attach] 行】
+GitHub Releases：https://github.com/Eanrach/ProfessionSkillUpChance/releases/tag/v2.0.1
+新手盒子：https://www.wclbox.com/games/1/PluginItem/51214
+CurseForge：[待确认，发布前替换为项目页面链接][/quote]
+
+[size=130%][b]功能[/b][/size]
+[list]
+[*]配方列表每行右端显示升点概率，文字颜色随难度：橙、黄、绿、灰。
+[*]选中配方后，配方窗体下方显示“升点几率”面板：技能等级、概率、单次技能点数（大于 1 时），以及橙、黄、绿、灰四段断点条和当前位置标记。
+[*]面板按窗体底部剩余空间显示为完整（96px）、无标题紧凑（56px）或单行条（24px）；空间不足时隐藏，不覆盖配方内容与其他插件绘制的内容。
+[*]多阶级配方按已学到的最高阶级计算；未学会、不能升点或被锁定的配方不显示概率。
+[*]技能变化、切换配方、列表刷新时自动更新；打开专业窗口时按当前配方刷新。
+[/list]
+
+[size=130%][b]界面示意[/b][/size]
+【发帖时上传图片 assets/preview-rows.png，保留编辑器生成的图片标签】
+【发帖时上传图片 assets/preview-panel.png，保留编辑器生成的图片标签】
+[i]两张图均为按插件实际文字离线绘制的示意，不是游戏截图。[/i]
+
+[size=130%][b]安装[/b][/size]
+[list]
+[*]下载 zip 并解压。
+[*]把 ProfessionSkillUpChance 文件夹放入正式服插件目录：
+[code]World of Warcraft\_retail_\Interface\AddOns\[/code]
+[*]确认路径为：[code]...\Interface\AddOns\ProfessionSkillUpChance\ProfessionSkillUpChance.toc[/code]
+[*]重进游戏，或在游戏内输入 /reload。
+[*]打开任意专业窗口，切换到“配方”页。
+[/list]
+
+[size=130%][b]命令[/b][/size]
+[list]
+[*][code]/psuc[/code] 或 [code]/psuc status[/code]：查看开关状态与帮助
+[*][code]/psuc row[/code]：开关配方列表行内概率
+[*][code]/psuc panel[/code]：开关配方下方的面板
+[*][code]/psuc on[/code]、[code]/psuc off[/code]：两项全部打开、全部关闭
+[*][code]/psuc reset[/code]：恢复默认（两项均打开）
+[*][code]/psuc debug[/code]：输出安装状态、最近一次计算与布局诊断
+[/list]
+设置保存在 ProfessionSkillUpChanceDB。
+
+[size=130%][b]计算方式[/b][/size]
+[list]
+[*]断点来自暴雪游戏数据表 SkillLineAbility：黄等级取 TrivialSkillLineRankLow，灰等级取 TrivialSkillLineRankHigh。随包数据为构建 12.1.7.71586，共 7977 条。
+[*]橙为必定获得技能点（100%），灰为不再获得技能点（0%）。
+[*]黄到灰之间按直线计算：[code]floor((灰 - 技能) / (灰 - 黄) * 100 + 0.5)[/code]；绿色配色从黄、灰的中点开始。
+[*]正式服先按基础技能等级判断配方是否落在游戏报告的难度区间；不符合时再用计入技能加成的等级；两者都不符合的黄、绿配方不显示概率。
+[*]面板断点条从 [code]max(1, 黄 - (灰 - 黄))[/code] 画到 [code]灰 + max(6, floor((灰 - 起点) * 0.08))[/code]，白线表示计算所用的技能等级。
+[/list]
+
+[size=130%][b]已知限制[/b][/size]
+[list]
+[*]仅支持正式服 12.x；经典旧世、探索赛季、周年服、Mists 等不适用。
+[*]数据对应构建 12.1.7.71586；游戏更新后新增的配方需要重新生成 Breakpoints.lua（生成脚本随包提供），缺少断点的配方不显示概率。
+[*]若同时启用 EllesmereUI 的专业窗口美化模块，可能出现两套几率显示；可分别用各插件的开关关闭。
+[*]离线测试 25 组通过，Lua 5.1 语法检查通过；实机显示以你的客户端为准。
+[/list]
+
+[size=130%][b]更新[/b][/size]
+[b]2.0.1[/b]
+[list]
+[*]图标改为无文字图形。
+[*]插件描述文件增加本地化标题与说明：默认英文，简体中文使用 Title-zhCN / Notes-zhCN。
+[*]新增英文 README、CurseForge 中英文描述与新手盒子中文描述。
+[*]功能、数据与 2.0.0 相同。
+[/list]
+[b]2.0.0[/b]
+[list]
+[*]首个公开版本，独立实现，MIT 许可。
+[*]配方列表行内百分比与配方下方的升点几率面板。
+[*]断点数据从暴雪 SkillLineAbility 表生成，生成脚本随包提供。
+[/list]
+
+[size=130%][b]项目地址[/b][/size]
+GitHub：https://github.com/Eanrach/ProfessionSkillUpChance
+更新记录：https://github.com/Eanrach/ProfessionSkillUpChance/blob/main/CHANGELOG.md
+English README：https://github.com/Eanrach/ProfessionSkillUpChance/blob/main/README.en.md
+问题反馈：https://github.com/Eanrach/ProfessionSkillUpChance/issues
+
+[size=130%][b]反馈[/b][/size]
+回帖请附：复现步骤、[code]/psuc debug[/code] 的输出、报错文字或截图。
+
+[size=130%][b]许可[/b][/size]
+独立实现，不包含 EllesmereUI 的代码或数据文件；代码、文档与断点表以 MIT 许可发布。断点数值来自暴雪游戏数据表。不附属于暴雪娱乐，也未获其认可。
