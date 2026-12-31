@@ -4,14 +4,14 @@
 
 魔兽世界正式服单体插件，在专业窗口显示配方升级技能点的概率。
 
-- 当前版本：2.0.1
+- 当前版本：2.0.2
 - 适用版本：正式服 12.x（TOC Interface 120000–120200；数据构建 12.1.7.71586）
 - 许可：MIT（见 [LICENSE](LICENSE)）
 - 更新记录：[CHANGELOG.md](CHANGELOG.md)
 - English README：[README.en.md](README.en.md)
 - 项目主页：[GitHub](https://github.com/Eanrach/ProfessionSkillUpChance)
 - 下载：[GitHub Releases](https://github.com/Eanrach/ProfessionSkillUpChance/releases/latest)
-- 新手盒子：[专业升点几率](https://www.wclbox.com/games/1/PluginItem/51214)
+- 新手盒子：[专业升级几率](https://www.wclbox.com/games/1/PluginItem/51214)
 
 ## 界面示意
 
@@ -19,20 +19,20 @@
 
 ![配方列表行内概率](assets/preview-rows.png)
 
-![配方下方的升点几率面板](assets/preview-panel.png)
+![配方下方的升级几率面板](assets/preview-panel.png)
 
 ## 功能
 
 - 配方列表每行右端显示本次制作获得技能点的概率，文字颜色与配方难度一致：橙、黄、绿、灰。
-- 选中配方后，在配方窗体下方显示"升点几率"面板：技能等级、概率、单次获得的技能点数（大于 1 时），以及带橙、黄、绿、灰四段断点和当前位置标记的进度条。
+- 选中配方后，在配方窗体下方显示"升级几率"面板：技能等级、概率、单次获得的技能点数（大于 1 时），以及带橙、黄、绿、灰四段断点和当前位置标记的进度条。
 - 面板按窗体底部剩余空间显示为完整面板（96px）、无标题紧凑版（56px）或单行条（24px）；空间不足时隐藏，不覆盖配方内容或其他插件绘制的内容。
-- 多阶级配方按已学到的最高阶级计算；未学会、不能升点或被锁定的配方不显示概率。
+- 多阶级配方按已学到的最高阶级计算；未学会、不能升级或被锁定的配方不显示概率。
 - 技能变化、切换配方、列表刷新时自动更新；打开窗口时按当前配方刷新。
 - 不依赖其他插件；不修改暴雪界面原有脚本，只用 `hooksecurefunc` 和自建框体。
 
 ## 安装
 
-1. 从 [Releases](https://github.com/Eanrach/ProfessionSkillUpChance/releases/latest) 下载 `ProfessionSkillUpChance-v2.0.1.zip`。
+1. 从 [Releases](https://github.com/Eanrach/ProfessionSkillUpChance/releases/latest) 下载 `ProfessionSkillUpChance-v2.0.2.zip`。
 2. 解压后把 `ProfessionSkillUpChance` 文件夹放进 `World of Warcraft/_retail_/Interface/AddOns/`。
 3. 重新加载界面或重启游戏。
 

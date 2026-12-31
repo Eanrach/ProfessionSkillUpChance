@@ -5,12 +5,12 @@ local text = {}
 ns.L = text
 
 if GetLocale() == "zhCN" then
-    text.HEADER = "升点几率"
+    text.HEADER = "升级几率"
     text.SKILL_LEVEL = "技能等级：%d"
     text.CHANCE = "%d%% 几率"
     text.CHANCE_POINTS = "%d%% 几率（+%d 点）"
 
-    text.TITLE = "专业升点几率"
+    text.TITLE = "专业升级几率"
     text.STATUS = "配方行内：%s；配方面板：%s"
     text.ON = "开"
     text.OFF = "关"

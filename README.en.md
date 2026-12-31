@@ -2,7 +2,7 @@
 
 A World of Warcraft retail addon that shows how likely each profession recipe is to grant a skill point.
 
-- Current version: 2.0.1
+- Current version: 2.0.2
 - Supported client: Retail 12.x (TOC Interface 120000–120200; breakpoint data build 12.1.7.71586)
 - License: MIT (see [LICENSE](LICENSE))
 - Changelog: [CHANGELOG.md](CHANGELOG.md)
@@ -28,7 +28,7 @@ Rendered from the addon's actual strings; not in-game screenshots.
 
 ## Installation
 
-1. Download `ProfessionSkillUpChance-v2.0.1.zip` from [Releases](https://github.com/Eanrach/ProfessionSkillUpChance/releases/latest).
+1. Download `ProfessionSkillUpChance-v2.0.2.zip` from [Releases](https://github.com/Eanrach/ProfessionSkillUpChance/releases/latest).
 2. Extract the `ProfessionSkillUpChance` folder into `World of Warcraft/_retail_/Interface/AddOns/`.
 3. Reload the UI or restart the game.
 

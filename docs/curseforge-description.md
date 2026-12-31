@@ -1,13 +1,13 @@
-## ProfessionSkillUpChance（专业升点几率）
+## ProfessionSkillUpChance（专业升级几率）
 
-魔兽世界正式服插件：在专业窗口显示配方升级技能点的概率与断点。当前版本 2.0.1，适用正式服 12.1.7（Interface 120107），MIT 许可。
+魔兽世界正式服插件：在专业窗口显示配方升级技能点的概率与断点。当前版本 2.0.2，适用正式服 12.1.7（Interface 120107），MIT 许可。
 
 ### 功能
 
-- 配方列表每行右端显示升点概率，文字颜色随难度（橙、黄、绿、灰）。
-- 选中配方后，配方窗体下方显示"升点几率"面板：技能等级、概率、单次技能点数（大于 1 时）、橙/黄/绿/灰四段断点条与当前位置标记。
+- 配方列表每行右端显示升级概率，文字颜色随难度（橙、黄、绿、灰）。
+- 选中配方后，配方窗体下方显示"升级几率"面板：技能等级、概率、单次技能点数（大于 1 时）、橙/黄/绿/灰四段断点条与当前位置标记。
 - 面板按剩余空间显示为完整（96px）、无标题紧凑（56px）或单行条（24px）；空间不足时隐藏，不覆盖配方内容与其他插件内容。
-- 多阶级配方按已学到的最高阶级计算；未学会、不能升点或被锁定的配方不显示概率。
+- 多阶级配方按已学到的最高阶级计算；未学会、不能升级或被锁定的配方不显示概率。
 - 技能变化、切换配方、列表刷新时自动更新；打开专业窗口时按当前配方刷新。
 
 ### 界面示意
@@ -16,11 +16,11 @@
 
 ![配方列表行内概率](https://raw.githubusercontent.com/Eanrach/ProfessionSkillUpChance/main/assets/preview-rows.png)
 
-![配方下方的升点几率面板](https://raw.githubusercontent.com/Eanrach/ProfessionSkillUpChance/main/assets/preview-panel.png)
+![配方下方的升级几率面板](https://raw.githubusercontent.com/Eanrach/ProfessionSkillUpChance/main/assets/preview-panel.png)
 
 ### 安装
 
-下载 `ProfessionSkillUpChance-v2.0.1.zip`，解压后把 `ProfessionSkillUpChance` 文件夹放入 `World of Warcraft/_retail_/Interface/AddOns/`，重新加载界面或重启游戏。
+下载 `ProfessionSkillUpChance-v2.0.2.zip`，解压后把 `ProfessionSkillUpChance` 文件夹放入 `World of Warcraft/_retail_/Interface/AddOns/`，重新加载界面或重启游戏。
 
 ### 命令
 
@@ -47,13 +47,13 @@
 ### 项目地址
 
 - GitHub：https://github.com/Eanrach/ProfessionSkillUpChance
-- GitHub Releases：https://github.com/Eanrach/ProfessionSkillUpChance/releases/tag/v2.0.1
+- GitHub Releases：https://github.com/Eanrach/ProfessionSkillUpChance/releases/tag/v2.0.2
 
 ---
 
 ## ProfessionSkillUpChance
 
-A World of Warcraft retail addon that shows how likely each profession recipe is to grant a skill point. Version 2.0.1, Retail 12.1.7 (Interface 120107), MIT license.
+A World of Warcraft retail addon that shows how likely each profession recipe is to grant a skill point. Version 2.0.2, Retail 12.1.7 (Interface 120107), MIT license.
 
 ### Features
 
@@ -73,7 +73,7 @@ Rendered offline from the addon's actual strings; not in-game screenshots.
 
 ### Installation
 
-Download `ProfessionSkillUpChance-v2.0.1.zip`, extract the `ProfessionSkillUpChance` folder into `World of Warcraft/_retail_/Interface/AddOns/`, then reload the UI or restart the game.
+Download `ProfessionSkillUpChance-v2.0.2.zip`, extract the `ProfessionSkillUpChance` folder into `World of Warcraft/_retail_/Interface/AddOns/`, then reload the UI or restart the game.
 
 ### Commands
 
@@ -100,4 +100,4 @@ Independent implementation. It contains no EllesmereUI code or data files. Code,
 ### Links
 
 - GitHub: https://github.com/Eanrach/ProfessionSkillUpChance
-- GitHub Releases: https://github.com/Eanrach/ProfessionSkillUpChance/releases/tag/v2.0.1
+- GitHub Releases: https://github.com/Eanrach/ProfessionSkillUpChance/releases/tag/v2.0.2

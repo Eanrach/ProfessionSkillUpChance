@@ -468,7 +468,7 @@ do
     eq(panel.level:GetText(), "技能等级：50", "level line")
     eq(panel.chance:GetText(), "67% 几率", "chance line")
     eq(panel.chance._color[2], 0.82, "chance text yellow below the green start")
-    eq(panel.title:GetText(), "升点几率", "panel title")
+    eq(panel.title:GetText(), "升级几率", "panel title")
     ok(panel.title:IsShown(), "full panel shows its title")
     eq(panel.ticks[2]:GetText(), "40", "yellow tick")
     eq(panel.ticks[3]:GetText(), "55", "green tick")
