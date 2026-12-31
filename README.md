@@ -9,6 +9,14 @@
 - 项目主页：[GitHub](https://github.com/Eanrach/ProfessionSkillUpChance)
 - 下载：[GitHub Releases](https://github.com/Eanrach/ProfessionSkillUpChance/releases/latest)
 
+## 界面示意
+
+以下为按插件实际文案离线绘制的示意，不是游戏内截图。
+
+![配方列表行内概率](assets/preview-rows.png)
+
+![配方下方的升点几率面板](assets/preview-panel.png)
+
 ## 功能
 
 - 配方列表每行右端显示本次制作获得技能点的概率，文字颜色与配方难度一致：橙、黄、绿、灰。
@@ -80,6 +88,7 @@ ProfessionSkillUpChance.toc   插件描述文件
 Core.lua                      主逻辑
 Breakpoints.lua               断点数据（生成）
 Locales.lua                   中英文文案
+assets/                       图标与界面示意图片
 tools/generate_breakpoints.py 断点数据生成脚本
 tools/build_release.py        打包发布 zip 与 SHA256SUMS.txt
 tests/                        离线测试与语法检查
